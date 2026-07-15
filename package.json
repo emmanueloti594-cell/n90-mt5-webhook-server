@@ -1,0 +1,20 @@
+{
+  "name": "n90-mt5-webhook-server",
+  "version": "1.0.0",
+  "description": "Standalone Node.js Express webhook receiver for MetaTrader 5 integration",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "cors": "^2.8.5",
+    "morgan": "^1.10.0"
+  },
+  "author": "Ninety-90 Systems",
+  "license": "MIT"
+}
